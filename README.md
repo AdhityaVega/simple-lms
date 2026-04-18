@@ -68,6 +68,10 @@ simple-lms/
 ├── manage.py           # Utilitas command-line Django
 ├── requirements.txt    # Daftar dependensi Python
 └── README.md           # Dokumentasi project
+```
 
-## Screenshot Hasil
+---
+
+## 📸 Screenshot Hasil
+
 ![Django Welcome Page](ss.png)
