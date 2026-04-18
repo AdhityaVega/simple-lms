@@ -1,0 +1,15 @@
+# Mengabaikan file environment yang berisi password/secret key
+.env
+
+# Mengabaikan file cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mengabaikan folder database lokal bawaan (jika ada)
+db.sqlite3
+
+# Mengabaikan file system Mac/Windows
+.DS_Store
+Thumbs.db
